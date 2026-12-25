@@ -1,0 +1,13 @@
+.pagination-nav { display: none !important; }
+:root { --ifm-font-size-base: 112.5%; }
+
+.markdown h1, .markdown h2, .markdown h3,
+.markdown h4, .markdown h5, .markdown h6 {
+  margin-bottom: 0.75rem !important;
+}
+
+.markdown li + li,
+.markdown li > ul,
+.markdown li > ol {
+  margin-top: 0.5rem;
+}
