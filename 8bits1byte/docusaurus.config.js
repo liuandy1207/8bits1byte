@@ -1,7 +1,7 @@
 export default {
   title: "8bits1byte",
-  url: "https://liuandy1207.github.io",
-  baseUrl: "/8bits1byte/",
+  url: "https://8bits1byte.ca",
+  baseUrl: "/",
   trailingSlash: false,
   presets: [
     [
