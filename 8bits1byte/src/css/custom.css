@@ -11,3 +11,9 @@
 .markdown li > ol {
   margin-top: 0.5rem;
 }
+
+.card .text--truncate {
+  white-space: normal !important;
+  overflow: visible !important;
+  text-overflow: clip !important;
+}
